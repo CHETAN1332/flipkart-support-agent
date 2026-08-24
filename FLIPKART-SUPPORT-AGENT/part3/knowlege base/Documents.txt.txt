@@ -1,0 +1,12 @@
+Document 1: Apparel and footwear return window is 15 days from delivery.
+Document 2: Electronics return window is 7 days from delivery.
+Document 3: Home and furniture return window is 10 days from delivery.
+Document 4: COD refunds are processed within 3-5 business days after pickup.
+Document 5: Prepaid refunds are processed within 2-3 business days after pickup.
+Document 6: Standard delivery SLA is 3-5 business days.
+Document 7: Express delivery SLA is 1-2 business days.
+Document 8: Reverse pickup is free for all eligible returns.
+Document 9: To be eligible for reverse pickup, item must be in original packaging.
+Document 10: Return pickup is not available for remote pin codes.
+Document 11: Beauty products are eligible for return only if unopened.
+Document 12: Orders with missing accessories are not eligible for full refund.
